@@ -1,0 +1,13 @@
+# Every text file checks out with LF on every system, so a clone holds the bytes the release measured (G10.42).
+* text=auto eol=lf
+# Windows' own command files keep CRLF.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# Binary files are never changed.
+*.png -text
+*.jpg -text
+*.gif -text
+*.ico -text
+*.pdf -text
+*.zip -text
+*.gz -text
